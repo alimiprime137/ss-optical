@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>S.S Optical &amp; Eye Care Centre | Eye Testing &amp; Glasses, Khangabok, Thoubal</title>
+<meta name="claude:search" content="Website for S.S Optical &amp; Eye Care Centre, an optical shop opposite District Hospital, Khangabok, Thoubal, Manipur. Computerised eye testing, prescription glasses, sunglasses, frames and contact lenses. Warm, natural design with an illustrated Loktak Lake landscape of Manipur.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ea;--bg2:#f1e9d4;--card:#fffdf6;--line:rgba(60,70,40,.16);--tx:#26301f;--mut:#5f6a52;--gr:#3f7d4e;--gr2:#2c5e3a;--lake:#2f8f9d;--red:#c8372d;--sun:#f0a23b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);}
+.glass{aspect-ratio:4/3.2;display:grid;place-items:center;border-radius:150px 22px 150px 22px;background:linear-gradient(135deg,color-mix(in srgb,var(--gr) 22%,var(--card)),color-mix(in srgb,var(--lake) 22%,var(--card)));border:1px solid var(--line)}
+.glass svg{width:70%;stroke:var(--gr2);fill:none;stroke-width:2.5;stroke-linecap:round}
+
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a14;--bg2:#18231b;--card:#1b271e;--line:rgba(200,225,190,.16);--tx:#eef3e4;--mut:#a5b59a;--gr:#6fbf82;--gr2:#9ad8a8;--lake:#5cc1cf}}
+:root[data-theme="dark"]{--bg:#121a14;--bg2:#18231b;--card:#1b271e;--line:rgba(200,225,190,.16);--tx:#eef3e4;--mut:#a5b59a;--gr:#6fbf82;--gr2:#9ad8a8;--lake:#5cc1cf}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:17px}.logo b{color:var(--red)}
+nav ul{display:flex;gap:24px;list-style:none;padding:0;font-size:14px;color:var(--mut)}
+nav ul a:hover{color:var(--gr)}
+.btn{display:inline-flex;align-items:center;padding:12px 24px;border-radius:999px;font-weight:600;font-size:15px;background:var(--gr);color:#fff;transition:.25s}
+.btn:hover{transform:translateY(-2px);background:var(--gr2);color:#fff}
+.btn.o{background:none;color:var(--tx);border:1.5px solid var(--gr)}
+.btn.o:hover{background:var(--gr);color:#fff}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:center;padding:56px 0 40px}
+.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lake);font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,58px);line-height:1.1;margin:12px 0 16px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{color:var(--mut);margin-bottom:26px;max-width:480px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.scene{border-radius:28px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(40,60,30,.5);border:1px solid var(--line)}
+.scene svg{display:block;width:100%;height:auto}
+.sun{transform-origin:560px 150px;animation:pulse 6s ease-in-out infinite}
+.cl{animation:drift 40s linear infinite alternate}
+.cl2{animation:drift 55s linear infinite alternate-reverse}
+.boat{animation:bob 4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+@keyframes drift{to{transform:translateX(70px)}}
+@keyframes bob{50%{transform:translateY(4px) rotate(1deg)}}
+.sec{padding:70px 0}
+.sec h2{font-size:clamp(26px,4vw,38px);margin:8px 0 12px;line-height:1.2}
+.sub{color:var(--mut);max-width:580px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px -14px rgba(40,60,30,.35)}
+.ic{width:52px;height:52px;border-radius:50%;background:color-mix(in srgb,var(--gr) 15%,transparent);display:grid;place-items:center;margin-bottom:14px}
+.ic svg{width:28px;height:28px;stroke:var(--gr);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:17px;margin-bottom:6px}.card p{font-size:14px;color:var(--mut);line-height:1.6}
+.band{background:var(--bg2);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;margin-top:34px}
+.step span{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--sun);color:#2b1a00;font:800 18px Fraunces;margin-bottom:10px}
+.step p{color:var(--mut);font-size:14px}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+.fr{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 12px 12px;text-align:center;transition:.3s}
+.fr:hover{transform:rotate(-1.5deg) scale(1.04)}
+.fr svg{width:84%;stroke:var(--tx);fill:none;stroke-width:3;stroke-linecap:round}
+.fr small{display:block;color:var(--mut);font-size:13px;margin-top:6px}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:center}
+.about p{color:var(--mut);margin-bottom:14px}
+.checks{list-style:none;padding:0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;font-weight:500}
+.checks li::before{content:"✓";display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:var(--gr);color:#fff;font-size:13px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px}
+.box h3{margin-bottom:10px}.box p{color:var(--mut);margin-bottom:6px}
+.num{font:800 clamp(28px,5vw,40px) Fraunces;color:var(--red);display:block;margin:6px 0 14px}
+.open{color:var(--gr);font-weight:600}
+.ridge{display:block;width:100%;height:auto;margin-bottom:-1px}
+footer{background:var(--gr2);color:#eef6e6;padding:26px 0 34px;text-align:center;font-size:13px}
+.rv{opacity:0;transform:translateY(22px);transition:.8s}.rv.on{opacity:1;transform:none}
+@media (max-width:780px){nav ul{display:none}.hero,.about,.visit{grid-template-columns:1fr}.hero{padding-top:30px}.sec{padding:52px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top"><b>S.S</b> Optical &amp; Eye Care</a>
+<ul><li><a href="#services">Services</a></li><li><a href="#process">How it works</a></li><li><a href="#frames">Frames</a></li><li><a href="#visit">Visit</a></li></ul>
+<a class="btn" href="tel:9612976161">Call Now</a></div></nav>
+
+<header class="wrap hero" id="top">
+<div>
+<span class="tag">Computerised Eye Testing · Khangabok, Thoubal</span>
+<h1><em>S.S Optical</em> &amp; Eye Care Centre: clear vision, better life</h1>
+<p>Accurate computerised eye tests, a wide range of quality frames and honest advice from a friendly team, opposite District Hospital, Khangabok.</p>
+<div class="cta"><a class="btn" href="tel:9612976161">Call 9612976161</a><a class="btn o" href="#visit">Find us</a></div>
+</div>
+<div class="glass" aria-hidden="true"><svg viewBox="0 0 120 50"><circle cx="30" cy="27" r="20"/><circle cx="90" cy="27" r="20"/><path d="M50 24q10-6 20 0M10 24L4 10M110 24l6-14"/><circle cx="30" cy="27" r="7"/><circle cx="90" cy="27" r="7"/></svg></div>
+</header>
+
+<section class="sec" id="services"><div class="wrap">
+<span class="tag">What we offer</span><h2 class="rv">Everything for your eyes, under one roof</h2>
+<p class="sub rv">From a quick check-up to your next pair of glasses, we make it simple.</p>
+<div class="grid">
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 12c3-6 17-6 20 0-3 6-17 6-20 0z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Computerised Eye Testing</h3><p>Modern equipment for a precise prescription, every time.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="14" r="4.5"/><circle cx="17.5" cy="14" r="4.5"/><path d="M11 13q1-1.5 2 0M2 14l2-7M22 14l-2-7"/></svg></div><h3>Prescription Glasses</h3><p>Lenses made to your exact power and fitted to your face.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 9h20l-2 6q-1 3-4 3t-4-3h-0q-1 3-4 3t-4-3z"/></svg></div><h3>Sunglasses</h3><p>Stylish shades for every look and every budget.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12q9-9 18 0-9 9-18 0z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Contact Lenses</h3><p>Comfortable options with expert advice on the right fit.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg></div><h3>Quality Assured</h3><p>Dependable products and service you can trust.</p></div>
+</div></div></section>
+
+<section class="sec band" id="process"><div class="wrap">
+<span class="tag">How it works</span><h2 class="rv">Four easy steps to better vision</h2>
+<div class="steps">
+<div class="step rv"><span>1</span><h3>Walk in</h3><p>Visit us opposite District Hospital, Khangabok.</p></div>
+<div class="step rv"><span>2</span><h3>Eye test</h3><p>A quick computerised test with modern equipment.</p></div>
+<div class="step rv"><span>3</span><h3>Choose</h3><p>Pick your frames and lenses with friendly guidance.</p></div>
+<div class="step rv"><span>4</span><h3>See clearly</h3><p>Collect your glasses and enjoy a better view.</p></div>
+</div></div></section>
+
+<section class="sec" id="frames"><div class="wrap">
+<span class="tag">Frames</span><h2 class="rv">All kinds of frames for every face and budget</h2>
+<div class="frames">
+<div class="fr rv"><svg viewBox="0 0 120 50"><rect x="6" y="10" width="40" height="30" rx="8"/><rect x="74" y="10" width="40" height="30" rx="8"/><path d="M46 20q14-6 28 0"/></svg><small>Classic</small></div>
+<div class="fr rv"><svg viewBox="0 0 120 50"><circle cx="28" cy="25" r="19"/><circle cx="92" cy="25" r="19"/><path d="M47 22q13-6 26 0"/></svg><small>Round</small></div>
+<div class="fr rv"><svg viewBox="0 0 120 50"><path d="M6 12h42l-4 24q-2 6-10 6H18q-8 0-10-6zM72 12h42l-2 24q-2 6-10 6H84q-8 0-10-6z" fill="currentColor" fill-opacity=".18"/><path d="M48 18q12-5 24 0"/></svg><small>Sunglasses</small></div>
+<div class="fr rv"><svg viewBox="0 0 120 50"><path d="M6 14q20-6 40 0l-3 20q-17 8-34 0zM74 14q20-6 40 0l-3 20q-17 8-34 0z"/><path d="M46 20q14-5 28 0"/></svg><small>Cat-eye</small></div>
+</div></div></section>
+
+<section class="sec band" id="about"><div class="wrap about">
+<div><span class="tag">About us</span><h2 class="rv">Your trusted eye care destination</h2>
+<p class="rv">S.S Optical &amp; Eye Care Centre offers accurate computerised eye testing using modern equipment, so you get a precise prescription every time.</p>
+<p class="rv">Our shop has stylish eyeglasses, sunglasses and prescription glasses to suit every face and budget, plus contact lenses and expert advice. Whether it is a routine check-up, new spectacles or a replacement pair, our friendly team offers honest guidance and dependable service.</p></div>
+<ul class="checks rv"><li>Accurate Testing</li><li>Wide Range of Frames</li><li>Quality Assured</li><li>Expert Care</li></ul>
+</div></section>
+
+<section class="sec" id="visit"><div class="wrap">
+<span class="tag">Visit us</span><h2 class="rv">Come see us in Khangabok</h2>
+<div class="visit" style="margin-top:30px">
+<div class="box rv"><h3>Call us</h3><a class="num" href="tel:9612976161">9612976161</a><p class="open">Opens 8:30 AM</p><a class="btn" href="tel:9612976161" style="margin-top:12px">Call Now</a></div>
+<div class="box rv"><h3>Find the shop</h3><p>Opposite District Hospital, Part I, Thoubal, Khangabok, Manipur 795138</p><p>Plus code: J2G7+JF</p><a class="btn o" style="margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=S.S+Optical+Eye+Care+Centre+Khangabok+Thoubal+Manipur+795138" target="_blank" rel="noopener">Open in Maps</a></div>
+</div></div></section>
+
+<svg class="ridge" viewBox="0 0 800 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30L100 10 200 34 320 6 450 36 580 8 700 32 800 14V60Z" fill="#2c5e3a"/></svg>
+<footer><div class="wrap">© S.S Optical &amp; Eye Care Centre · Opposite District Hospital, Khangabok, Thoubal, Manipur</div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+</script>
+</body>
+</html>
